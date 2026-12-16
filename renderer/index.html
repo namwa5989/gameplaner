@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' gfimg: data:; style-src 'self' 'unsafe-inline'; script-src 'self'">
+  <title>GameForge</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <aside id="side">
+    <div class="brand">
+      <img class="logo" src="icon.png" alt="">
+      <div><b>GameForge</b><small>게임 기획 대장간</small></div>
+    </div>
+    <button id="newBtn" class="primary wide">+ 새 게임</button>
+    <div id="projectList"></div>
+    <div class="side-foot">
+      <button id="importBtn" class="ghost wide">프로젝트 불러오기</button>
+      <button id="settingsBtn" class="ghost wide">⚙ AI 설정</button>
+      <div id="aiBadge" class="ai-badge"></div>
+    </div>
+  </aside>
+
+  <main id="main"></main>
+
+  <dialog id="settings"></dialog>
+  <div id="toast"></div>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
